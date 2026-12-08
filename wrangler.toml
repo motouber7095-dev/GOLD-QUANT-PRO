@@ -1,0 +1,6 @@
+
+name = "gold-quant-pro"
+main = "src/index.js"
+compatibility_date = "2026-12-08"
+
+workers_dev = true
